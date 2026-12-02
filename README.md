@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/78DataStructuresAndAlgorithms` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppDataStructuresAndAlgorithms`](https://github.com/YuZhangWang/CppDataStructuresAndAlgorithms) |
-| 配套博客 | [数据结构与算法练习集](https://yuzhang.wang/project-cpp-data-structures-and-algorithms/) |
+| 配套博客 | [数据结构与算法练习集](https://yuzhang.wang/189-cpp-data-structures-and-algorithms/) |
 
 ## 目录结构
 
@@ -148,7 +148,7 @@ void F1(unsigned Num)
 
 ## 相关文章
 
-- 博客文章：[数据结构与算法练习集](https://yuzhang.wang/project-cpp-data-structures-and-algorithms/)
+- 博客文章：[数据结构与算法练习集](https://yuzhang.wang/189-cpp-data-structures-and-algorithms/)
 - GitHub 仓库：[CppDataStructuresAndAlgorithms](https://github.com/YuZhangWang/CppDataStructuresAndAlgorithms)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
